@@ -1,5 +1,7 @@
 # winfetch
 
+> **Note — AI-assisted test project.** This project was built as a **test/learning project with AI assistance**: the code was written together with an AI coding agent (Mistral Vibe by Mistral AI) and tested/reviewed by a human. It is provided **"as is"** for experimentation and learning — no warranty, use at your own risk.
+
 An animated 3D "fetch" tool for Windows, written in **pure std Rust** — zero external crates.
 
 winfetch takes an ASCII logo (a built-in waving Windows flag, or your own file via
